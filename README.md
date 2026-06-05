@@ -53,8 +53,8 @@ Developed as a highly responsive web application designed for community health w
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/priyanshu200dpsafs-pixel/bloodscan-ai.git
-   cd bloodscan-ai
+   git clone https://github.com/priyanshu200dpsafs-pixel/BLOODSCAN_AR.git
+   cd BLOODSCAN_AR
    ```
 
 2. **Install dependencies:**
