@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f43f5e' stroke-width='2'%3E%3Cpath d='M12 2L2 22h20L12 2z'/%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#090d16" />
+    
+    <!-- SEO Meta Tags -->
+    <title>BloodScan AI - Turn Every Smartphone Into A Diagnostic Laboratory</title>
+    <meta name="description" content="Precision Edge-AI and WebAR colorimetric blood diagnostic scanning. Evaluate Hemoglobin, Glucose, and Malaria instantly, offline and online." />
+    <meta name="keywords" content="blood diagnostics, WebAR, health AI, PWA medical scanning, colorimetry edge analysis" />
+    
+    <!-- Open Graph / Social sharing -->
+    <meta property="og:title" content="BloodScan AI - Mobile Diagnostic Laboratory" />
+    <meta property="og:description" content="Instant colorimetric blood analytics on-device. Zero laboratory delays." />
+    <meta property="og:type" content="website" />
+
+    <!-- Google Fonts Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  </head>
+  <body>
+    <!-- App Root -->
+    <div id="root">
+      <!-- Premium CSS Loading Splash Screen -->
+      <div id="splash" style="
+        position: fixed;
+        inset: 0;
+        background-color: #090d16;
+        display: flex;
+        flex-direction: column;
+        alignItems: center;
+        justify-content: center;
+        z-index: 9999;
+        font-family: sans-serif;
+        color: #f1f5f9;
+        gap: 1.5rem;
+      ">
+        <div style="
+          width: 50px;
+          height: 50px;
+          border-radius: 12px;
+          background: linear-gradient(135deg, #f43f5e, #6366f1);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          box-shadow: 0 0 20px rgba(244, 63, 94, 0.4);
+          animation: float 2.5s ease-in-out infinite;
+        ">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+          </svg>
+        </div>
+        <div style="text-align: center;">
+          <h2 style="font-family: system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 1.5rem; margin: 0; letter-spacing: -0.02em;">BloodScan AI</h2>
+          <p style="font-size: 0.75rem; color: #64748b; margin-top: 0.25rem; text-transform: uppercase; letter-spacing: 0.05em;">Bootstrapping Diagnostic Core...</p>
+        </div>
+      </div>
+    </div>
+    
+    <script type="module" src="/src/main.tsx"></script>
+
+    <style>
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-8px); }
+      }
+    </style>
+  </body>
+</html>
